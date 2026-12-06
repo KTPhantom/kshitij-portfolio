@@ -1,0 +1,464 @@
+{
+  "pilot": {
+    "name": "Kshitij Tripathi",
+    "callsign": "MavericKT",
+    "role": "Machine learning & full-stack engineer",
+    "status": "Graduating July 2027",
+    "tagline": "I build machine-learning systems and the interfaces that put them to work.",
+    "bio": [
+      "I'm a computer science undergraduate at Vellore Institute of Technology, Bhopal, who builds machine-learning systems end to end — from the model and the data pipeline to the API and the interface someone actually uses.",
+      "My work spans computer vision, racing telemetry, recommendation engines and LLM agent pipelines, plus full-stack platforms piloted on working farms. Most recently I interned as an ML engineer at Birlasoft, building an engine that flags AI-assisted answers in interview transcripts.",
+      "Outside of shipping, I lead content and design for Google Developer Groups on Campus, running workshops on generative AI and cloud for hundreds of students, and serve as a Cisco Campus Ambassador."
+    ],
+    "contact": {
+      "phone": "+91 9821485402",
+      "email": "54kshitij.tripathi@gmail.com",
+      "linkedin": "linkedin.com/in/kshitij-tripathi-163415275",
+      "github": "github.com/KTPhantom"
+    },
+    "education": {
+      "base": "Vellore Institute of Technology",
+      "short": "VIT Bhopal",
+      "location": "Bhopal, India",
+      "degree": "B.E. in Computer Science",
+      "duration": "Aug 2023 – Jul 2027",
+      "cgpa": "8.61"
+    }
+  },
+  "aircraft_systems": {
+    "languages": [
+      "Python",
+      "C++",
+      "Java",
+      "JavaScript",
+      "TypeScript",
+      "Dart",
+      "SQL"
+    ],
+    "frontend": [
+      "React",
+      "Tailwind CSS",
+      "Vite",
+      "Flutter",
+      "Streamlit"
+    ],
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "FastAPI",
+      "REST API design",
+      "Telegram Bot API",
+      "Modular architecture"
+    ],
+    "databases": [
+      "MongoDB",
+      "MySQL",
+      "PostgreSQL",
+      "SQLite",
+      "Neo4j"
+    ],
+    "data_ml": [
+      "Pandas",
+      "scikit-learn",
+      "TensorFlow",
+      "Keras",
+      "OpenCV",
+      "YOLOv8",
+      "UMAP",
+      "HDBSCAN",
+      "TF-IDF",
+      "SBERT",
+      "Random Forest",
+      "FastF1"
+    ],
+    "genai": [
+      "Google Gemini API",
+      "LLM integrations",
+      "Agent orchestration",
+      "Prompt-injection defenses",
+      "Evaluation sets",
+      "LLM agent pipelines"
+    ],
+    "cloud": [
+      "AWS (EC2, S3, Lambda)",
+      "Oracle Cloud Infrastructure"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "GitHub Actions",
+      "Docker",
+      "CI/CD",
+      "pytest",
+      "N8N workflow automation",
+      "Brevo",
+      "Figma"
+    ],
+    "concepts": [
+      "REST API design",
+      "Agile / Scrum",
+      "System design",
+      "Machine learning",
+      "Computer vision",
+      "Generative AI",
+      "Unsupervised learning",
+      "Behavioral analytics"
+    ]
+  },
+  "mission_archive": [
+    {
+      "id": "fashion-ai",
+      "title": "FashionAI Assistant",
+      "visual": "vision",
+      "tech": [
+        "FastAPI",
+        "TensorFlow",
+        "OpenCV",
+        "YOLOv8",
+        "React"
+      ],
+      "date": "Dec 2025",
+      "featured": true,
+      "description": "End-to-end AI fashion recommendation system. A TensorFlow CNN trained on 6,000+ labeled outfit images reaches 87% style-classification accuracy; an OpenCV + YOLOv8 pipeline handles real-time color-harmony detection and garment segmentation across 12 style categories, served through a FastAPI REST API and a React + Tailwind front end.",
+      "details": [
+        "Built an end-to-end AI fashion recommendation system; trained a TensorFlow CNN on 6,000+ labeled outfit images, reaching 87% style-classification accuracy.",
+        "Engineered a computer-vision pipeline with OpenCV and YOLOv8 for real-time color-harmony detection and garment segmentation across 12 style categories.",
+        "Deployed a FastAPI REST API and a React + Tailwind CSS front end serving occasion-specific outfit recommendations with a sub-300 ms average response time."
+      ],
+      "stats": [
+        {
+          "label": "Classification accuracy",
+          "value": "87%"
+        },
+        {
+          "label": "Avg response time",
+          "value": "<300ms"
+        },
+        {
+          "label": "Training images",
+          "value": "6,000+"
+        }
+      ]
+    },
+    {
+      "id": "f1-telemetry",
+      "title": "F1 Driver Fingerprinting & Telemetry",
+      "visual": "telemetry",
+      "tech": [
+        "Python",
+        "Streamlit",
+        "FastF1",
+        "scikit-learn",
+        "UMAP",
+        "HDBSCAN"
+      ],
+      "date": "Oct 2025",
+      "featured": true,
+      "description": "Formula 1 telemetry analytics platform that identifies drivers by behavior alone. ML pipelines turn braking intensity, throttle modulation, steering dynamics, cornering consistency and gear-shift habits into behavioral fingerprints via UMAP + HDBSCAN clustering — re-identifying drivers on circuits the model has never seen.",
+      "details": [
+        "Developed an end-to-end Formula 1 telemetry analytics platform that identifies and classifies unique driver behavior patterns from high-frequency racing telemetry.",
+        "Engineered ML pipelines for telemetry preprocessing, feature engineering, dimensionality reduction and unsupervised clustering with UMAP and HDBSCAN.",
+        "Generated driver “fingerprints” from braking intensity, throttle modulation, steering dynamics, cornering consistency and gear-shift behavior for behavioral-biometrics analysis.",
+        "Implemented cross-track driver re-identification on unseen circuits, so recognition holds independent of track conditions.",
+        "Built interactive Streamlit dashboards for telemetry visualization, comparative driver analysis, clustering insights and performance exploration.",
+        "Applied statistical analysis, feature extraction and unsupervised learning to support anomaly detection, behavioral analytics and pattern recognition."
+      ],
+      "stats": [
+        {
+          "label": "Cross-track re-identification",
+          "value": "Unseen circuits"
+        },
+        {
+          "label": "Clustering",
+          "value": "UMAP + HDBSCAN"
+        },
+        {
+          "label": "Dashboards",
+          "value": "Streamlit"
+        }
+      ]
+    },
+    {
+      "id": "exam-agent",
+      "title": "Exam Prep AI Agent",
+      "visual": "pipeline",
+      "tech": [
+        "Python",
+        "Gemini API",
+        "GitHub Actions",
+        "Brevo",
+        "RSS",
+        "YAML"
+      ],
+      "date": "2026",
+      "featured": true,
+      "description": "A fully automated daily current-affairs digest for CDS/AFCAT exam prep. RSS feeds from PIB, The Hindu and Indian Express are summarized by the Gemini API into exam-relevant bullets and emailed through Brevo, orchestrated by a GitHub Actions cron — no server, no hosting cost. A modular, YAML-configured pipeline maps output to the 12 GK syllabus sections, with a Top 3 Today summary and a recall quiz.",
+      "details": [
+        "Built a fully automated daily current-affairs digest for CDS/AFCAT exam prep: RSS feeds (PIB, The Hindu, Indian Express) → Gemini API summarization into exam-relevant bullets → Brevo email delivery, orchestrated by a GitHub Actions cron with no server or hosting cost.",
+        "Designed a modular pipeline (scraper, summarizer, formatter, emailer) with a YAML-config-driven feed list, so sources can be added or swapped without touching code.",
+        "Mapped output into 12 topic sections aligned 1:1 with the CDS/AFCAT GK syllabus, plus an auto-generated “Top 3 Today” summary and a 5-question recall quiz.",
+        "Implemented --dry-run and --scrape-only flags for local testing, and kept all secrets (API keys, recipient email) in GitHub Actions repository secrets. Recurring cost: ₹0/month."
+      ],
+      "stats": [
+        {
+          "label": "Syllabus-aligned sections",
+          "value": "12"
+        },
+        {
+          "label": "Daily recall-quiz questions",
+          "value": "5"
+        },
+        {
+          "label": "Running cost / month",
+          "value": "₹0"
+        }
+      ],
+      "links": [
+        {
+          "label": "Source on GitHub",
+          "href": "https://github.com/KTPhantom/exam-helper-agent"
+        }
+      ]
+    },
+    {
+      "id": "coachela",
+      "title": "CoachELA — AI Coding Coach",
+      "visual": "code",
+      "tech": [
+        "TypeScript",
+        "JavaScript",
+        "VS Code API",
+        "LLM integrations"
+      ],
+      "featured": false,
+      "description": "A VS Code extension for explainable AI-assisted coding: code-structure mapping, reviewable code blocks with explanations, diff approval and undo, and modular agent orchestration that also tracks learning state and debugging hypotheses. Hardened with prompt-injection defenses and secret redaction.",
+      "details": [
+        "Developed a VS Code extension for explainable AI-assisted coding with code-structure mapping, reviewable code blocks, explanations, diff approval/undo and modular agent orchestration; it also tracks learning state and debugging hypotheses.",
+        "Built a 21-case evaluation set and recorded 95.2% valid-contract results; designed safeguards including prompt-injection defenses and secret redaction."
+      ],
+      "stats": [
+        {
+          "label": "Valid-contract results",
+          "value": "95.2%"
+        },
+        {
+          "label": "Evaluation cases",
+          "value": "21"
+        },
+        {
+          "label": "Safeguards",
+          "value": "Injection + redaction"
+        }
+      ]
+    },
+    {
+      "id": "recrutorr",
+      "title": "RecruTorr — Job-Matching Bot",
+      "visual": "filter",
+      "tech": [
+        "Python",
+        "Telegram Bot API",
+        "SQLite / PostgreSQL",
+        "TF-IDF",
+        "pytest"
+      ],
+      "featured": false,
+      "description": "A privacy-first Telegram job-matching bot. Ingests listings from multiple provider formats and feeds, parses resume profiles, and matches with hard eligibility filters plus TF-IDF similarity — with fit explanations and application tracking. Automated validation drops stale, duplicate, scam-like or mismatched listings; deterministic filters and pytest tests cover source domain, seniority and posting age.",
+      "details": [
+        "Built a privacy-first job-matching bot with ingestion from multiple provider formats and feeds, resume-profile parsing, and matching using hard eligibility filters and TF-IDF similarity — with fit explanations and application tracking.",
+        "Added automated validation for stale, duplicate, scam-like or mismatched listings; wrote pytest tests and deterministic filters for source domains, role seniority and posting age."
+      ],
+      "stats": [
+        {
+          "label": "Matching",
+          "value": "Filters + TF-IDF"
+        },
+        {
+          "label": "Listing validation",
+          "value": "4 checks"
+        },
+        {
+          "label": "Test suite",
+          "value": "pytest"
+        }
+      ]
+    },
+    {
+      "id": "krishi-pradhan",
+      "title": "Krishi Pradhan",
+      "visual": "sensors",
+      "tech": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "REST API"
+      ],
+      "date": "Nov 2024",
+      "featured": false,
+      "description": "Full-stack farm management system delivering real-time analytics on produce yield, inventory and sustainable-practice compliance for 30+ farm units, with 5 analytics dashboards tracking 8+ crop and inventory KPIs — no manual reporting.",
+      "details": [
+        "Architected a full-stack farm management platform delivering real-time analytics on produce yield, inventory and sustainable-practice compliance for 30+ farm units.",
+        "Integrated data-driven decision-making modules that improved yield-forecasting accuracy by 23% and reduced input waste by 18% across tracked farm operations.",
+        "Built 5 analytics dashboards visualizing 8+ crop and inventory KPIs, letting farm managers act on insights without manual reporting."
+      ],
+      "stats": [
+        {
+          "label": "Yield-forecast accuracy",
+          "value": "+23%"
+        },
+        {
+          "label": "Input waste",
+          "value": "-18%"
+        },
+        {
+          "label": "Farm units",
+          "value": "30+"
+        }
+      ]
+    },
+    {
+      "id": "skillink",
+      "title": "SkillLink",
+      "visual": "graph",
+      "tech": [
+        "JavaScript",
+        "Random Forest",
+        "SBERT"
+      ],
+      "date": "Oct 2024",
+      "featured": false,
+      "description": "Student collaboration platform with an ML recommendation engine matching students to researchers using Random Forest regression and SBERT sentence embeddings, tested across 150+ student–researcher pairs. Designed and shipped the front-end UI/UX in a 5-member Agile team.",
+      "details": [
+        "Developed an ML recommendation engine using Random Forest regression and SBERT sentence embeddings; achieved a 91% match-relevance score in user testing across 150+ student–researcher pairs.",
+        "Designed and shipped the front-end UI/UX as part of a 5-member Agile team, cutting mean time-to-match by 55% versus manual search."
+      ],
+      "stats": [
+        {
+          "label": "Match relevance",
+          "value": "91%"
+        },
+        {
+          "label": "Time-to-match",
+          "value": "-55%"
+        },
+        {
+          "label": "Pairs tested",
+          "value": "150+"
+        }
+      ]
+    },
+    {
+      "id": "stock-prediction",
+      "title": "Stock Price Prediction Model",
+      "visual": "candles",
+      "tech": [
+        "Python",
+        "scikit-learn",
+        "Pandas"
+      ],
+      "date": "Aug 2024",
+      "featured": false,
+      "description": "Predictive model for 15 NSE-listed equities trained on 5+ years of OHLCV data. Feature engineering and hyperparameter tuning reached 79% directional accuracy; vectorized Pandas operations and cached feature windows cut inference latency by 40%.",
+      "details": [
+        "Built a predictive ML model for 15 NSE-listed equities using 5+ years of OHLCV data; feature engineering and hyperparameter tuning reached 79% directional accuracy.",
+        "Reduced model inference latency by 40% through vectorized Pandas operations and caching of pre-computed feature windows."
+      ],
+      "stats": [
+        {
+          "label": "Directional accuracy",
+          "value": "79%"
+        },
+        {
+          "label": "Inference latency",
+          "value": "-40%"
+        },
+        {
+          "label": "Equities tracked",
+          "value": "15"
+        }
+      ]
+    }
+  ],
+  "flight_logs": [
+    {
+      "id": "birlasoft",
+      "kind": "experience",
+      "role": "Machine Learning Intern",
+      "base": "Birlasoft Ltd",
+      "location": "India",
+      "duration": "May 2026 – Jul 2026",
+      "achievements": [
+        "Built an interview-intelligence automation engine that analyzes candidate transcripts to detect potentially AI-assisted responses, applying pattern recognition to unstructured text.",
+        "Processed and structured large volumes of transcript data, identifying linguistic and behavioral anomaly patterns to flag irregularities for review.",
+        "Documented analysis methodology and findings to support knowledge sharing and downstream decisions."
+      ]
+    },
+    {
+      "id": "haritbhoomi",
+      "kind": "experience",
+      "role": "Application Development Intern",
+      "base": "HaritBhoomi AgroCultivators LLP",
+      "location": "Bhopal, India",
+      "duration": "Jun 2024 – Dec 2024",
+      "achievements": [
+        "Built a React + Node.js Farm ERP with IoT integration, cutting manual data-entry overhead by 65% for 3 farm supervisors.",
+        "Designed and deployed a REST API backend ingesting real-time telemetry from 12+ IoT sensor nodes for live yield and inventory dashboards.",
+        "Piloted at an ICAR-certified Farm of the Year: the 6-week trial reported a 40% improvement in worker efficiency and inventory utilization.",
+        "Delivered 4 production-ready versions in Agile two-week sprints, folding in on-ground agronomist feedback."
+      ]
+    },
+    {
+      "id": "agrotrace",
+      "kind": "experience",
+      "role": "Business Analyst (Freelance)",
+      "base": "AgroTrace Pvt Ltd",
+      "location": "Remote",
+      "duration": "Freelance",
+      "achievements": [
+        "Conducted end-to-end market research, business analysis and competitive landscape mapping, delivering a structured competitive analysis and business opportunity report."
+      ]
+    },
+    {
+      "id": "gdgc",
+      "kind": "leadership",
+      "role": "Lead, Content & Design Team",
+      "base": "Google Developer Groups on Campus (GDGC)",
+      "location": "VIT Bhopal",
+      "duration": "Sep 2025 – Present",
+      "achievements": [
+        "Directed an 8-member team producing technical content and design assets across 15+ published developer resources.",
+        "Organized and co-managed 12+ workshops and campus tech events attended by 300+ students, covering Generative AI, cloud and modern development practices.",
+        "Mentored 8 team members on technical writing, Figma and content strategy — a 40% quarter-over-quarter increase in event engagement."
+      ]
+    },
+    {
+      "id": "cisco",
+      "kind": "leadership",
+      "role": "Research Team Member; Cisco Campus Ambassador",
+      "base": "Cisco Community",
+      "location": "VIT Bhopal",
+      "duration": "May 2024 – Present",
+      "achievements": [
+        "Contributed to 6+ technical research documents on networking protocols, cybersecurity fundamentals and emerging cloud technologies.",
+        "Presented findings in 4 peer knowledge-sharing sessions for a community of 50+ students."
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Oracle Cloud Infrastructure 2025 Certified Generative AI Professional",
+      "issuer": "Oracle",
+      "year": "2025"
+    },
+    {
+      "name": "OCI 2025 Certified AI Foundations Associate",
+      "issuer": "Oracle",
+      "year": "2025"
+    },
+    {
+      "name": "Introduction to Machine Learning",
+      "issuer": "IBM",
+      "year": "2024"
+    }
+  ]
+}
